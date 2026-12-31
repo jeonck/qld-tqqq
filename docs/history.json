@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-30",
+  "state": 2,
+  "state_label": "손절 후 현금 대기",
+  "alloc": "QQQM 30% / 현금 70%",
+  "qqqm": 275.75,
+  "sma200": 283.25,
+  "above_sma": false,
+  "high52": 312.28,
+  "dd": -0.117,
+  "note": "복귀 조건: QQQM 312.28 회복"
+ },
+ {
   "date": "2026-12-29",
   "state": 2,
   "state_label": "손절 후 현금 대기",
